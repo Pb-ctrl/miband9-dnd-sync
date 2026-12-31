@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/work/
+!/work/v215/
+!/work/v215/*.java
+!/work/v215/*.py
+!/work/v215/*.ps1
